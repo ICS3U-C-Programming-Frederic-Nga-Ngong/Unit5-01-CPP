@@ -8,7 +8,7 @@
 
 
 // Function definition
-void tempconv(){
+void tempconv() {
     int usertemp_cel;
     int usertemp_far;
 
@@ -21,10 +21,10 @@ void tempconv(){
     usertemp_far = ((9 / 5) * usertemp_cel) + 32;
 
     // Display the result to the user
-    std::cout << "The temperature in degree farenheit is " << usertemp_far << " F\n";
+    std::cout << "The temperature in degree farenheit is " << usertemp_far
+    << " F\n";
 }
 
-int main(){
-
+int main() {
     tempconv();
 }
