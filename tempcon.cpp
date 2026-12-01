@@ -9,8 +9,8 @@
 
 // Function definition
 void tempconv() {
-    int usertemp_cel;
-    int usertemp_far;
+    float usertemp_cel;
+    float usertemp_far;
 
 
     // Get the temperature from the user
